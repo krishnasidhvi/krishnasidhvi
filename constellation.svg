@@ -1,0 +1,576 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Activity constellation for krishnasidhvi: 454 contributions in the last year, one star per day.">
+<title>Activity constellation for krishnasidhvi: 454 contributions in the last year, one star per day.</title>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#03060D"/><stop offset=".55" stop-color="#070D1A"/><stop offset="1" stop-color="#0D1830"/>
+</linearGradient>
+<radialGradient id="glowA" cx="88%" cy="0%" r="70%">
+  <stop offset="0" stop-color="#F59E0B" stop-opacity=".16"/><stop offset="1" stop-color="#F59E0B" stop-opacity="0"/>
+</radialGradient>
+<radialGradient id="glowB" cx="5%" cy="100%" r="60%">
+  <stop offset="0" stop-color="#0284C7" stop-opacity=".16"/><stop offset="1" stop-color="#0284C7" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+  <path d="M32 0H0V32" fill="none" stroke="#1E293B" stroke-width=".6" stroke-opacity=".5"/>
+</pattern>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<filter id="glowBig" x="-50%" y="-50%" width="200%" height="200%">
+  <feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<style>
+.sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }
+.mono { font-family: 'SF Mono', 'Cascadia Code', 'Fira Code', Consolas, 'Courier New', monospace; }
+@keyframes pulse { 0%, 100% { opacity: .35; } 50% { opacity: 1; } }
+@keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+.pulse { animation: pulse 2.6s ease-in-out infinite; }
+.blink { animation: blink 1s step-end infinite; }
+</style>
+<rect width="1200" height="420" rx="14" fill="url(#bg)"/>
+<rect width="1200" height="420" rx="14" fill="url(#glowA)"/>
+<rect width="1200" height="420" rx="14" fill="url(#glowB)"/>
+<rect x=".75" y=".75" width="1198.5" height="418.5" rx="13.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+<path d="M10 32V10H32" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.8"/><path d="M1168 10H1190V32" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.8"/><path d="M10 388V410H32" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.8"/><path d="M1168 410H1190V388" fill="none" stroke="#F59E0B" stroke-width="2" stroke-opacity="0.8"/>
+<rect x="0" y="-6" width="1200" height="2" fill="#FBBF24" opacity=".10"><animate attributeName="y" values="-6;426" dur="6s" repeatCount="indefinite"/></rect>
+<circle cx="370.06" cy="305.94" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="396.71" cy="118.02" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="776.65" cy="115.34" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="399.5" cy="33.82" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="1120.62" cy="259.32" r=".5" fill="#94A3B8" opacity="0.28"/>
+<circle cx="1172.96" cy="359.77" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="264.29" cy="391.02" r=".5" fill="#94A3B8" opacity="0.19"/>
+<circle cx="297.68" cy="213.56" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="720.26" cy="392.66" r=".5" fill="#94A3B8" opacity="0.17"/>
+<circle cx="943.06" cy="278.83" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="270.03" cy="317.91" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="362.8" cy="120.43" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="1163.02" cy="245.28" r=".5" fill="#94A3B8" opacity="0.13"/>
+<circle cx="1108.17" cy="226.01" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="409.27" cy="132.56" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="68.02" cy="95.65" r=".5" fill="#94A3B8" opacity="0.26"/>
+<circle cx="976.52" cy="138.56" r=".5" fill="#94A3B8" opacity="0.13"/>
+<circle cx="806.21" cy="222.18" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="911.36" cy="62.91" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="223.5" cy="78.96" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="695.59" cy="346.13" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="721.07" cy="308.93" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="37.87" cy="230.5" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="80.5" cy="201.87" r=".5" fill="#94A3B8" opacity="0.25"/>
+<circle cx="439.9" cy="387.21" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="403.38" cy="217.59" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="419.5" cy="311.13" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="856.63" cy="207.62" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="266.57" cy="231.38" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="603.16" cy="126.79" r=".5" fill="#94A3B8" opacity="0.28"/>
+<circle cx="785.61" cy="338.35" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="581.37" cy="223.05" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="970.09" cy="327.94" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="467.24" cy="26.39" r=".5" fill="#94A3B8" opacity="0.10"/>
+<circle cx="782.78" cy="115.89" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="905.05" cy="233.62" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="234.05" cy="134.28" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="109.99" cy="210.77" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="615.95" cy="358.93" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="767.39" cy="36.13" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="452.46" cy="110" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="1023.87" cy="136.16" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="1109.46" cy="47.42" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="1074.03" cy="334.41" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="338.86" cy="326.52" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="782.48" cy="310.15" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="547.68" cy="20.67" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="113.34" cy="339.42" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="171.05" cy="43.8" r=".5" fill="#94A3B8" opacity="0.13"/>
+<circle cx="116.88" cy="197.47" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="1113.58" cy="180.92" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="24.58" cy="356" r=".5" fill="#94A3B8" opacity="0.19"/>
+<circle cx="437.62" cy="194.5" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="1092.66" cy="395.74" r=".5" fill="#94A3B8" opacity="0.13"/>
+<circle cx="590.83" cy="68.01" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="664.58" cy="290.28" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="885.92" cy="287.4" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="1043.28" cy="140.24" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="958.24" cy="100.6" r=".5" fill="#94A3B8" opacity="0.13"/>
+<circle cx="908.26" cy="66.63" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="813.34" cy="103.03" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="667" cy="260.9" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="314.32" cy="300.66" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="786.98" cy="370.59" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="873.9" cy="314.7" r=".5" fill="#94A3B8" opacity="0.28"/>
+<circle cx="857.6" cy="102.22" r=".5" fill="#94A3B8" opacity="0.10"/>
+<circle cx="332.98" cy="296.14" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="624.03" cy="128.76" r=".5" fill="#94A3B8" opacity="0.28"/>
+<circle cx="520.39" cy="390.32" r=".5" fill="#94A3B8" opacity="0.10"/>
+<circle cx="363.21" cy="115.5" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="328.5" cy="152.46" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="575.86" cy="392.97" r=".5" fill="#94A3B8" opacity="0.10"/>
+<circle cx="808.86" cy="248.18" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="563.82" cy="166.13" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="939" cy="353.45" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="1019.36" cy="79.51" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="513.18" cy="56.14" r=".5" fill="#94A3B8" opacity="0.08"/>
+<circle cx="173.32" cy="172.71" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="875.37" cy="48.7" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="769.46" cy="62.82" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="322.49" cy="281.05" r=".5" fill="#94A3B8" opacity="0.26"/>
+<circle cx="1099.12" cy="125.61" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="1154.08" cy="361.47" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="246.22" cy="173.26" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="315.52" cy="342.12" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="592.95" cy="212.16" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="762.54" cy="113.88" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="519.54" cy="366.75" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="147.73" cy="194.7" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="1166.99" cy="204.08" r=".5" fill="#94A3B8" opacity="0.08"/>
+<circle cx="372.93" cy="268.36" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="510.42" cy="226.07" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="173.05" cy="321.85" r=".5" fill="#94A3B8" opacity="0.17"/>
+<circle cx="640.09" cy="69.38" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="60.07" cy="328.14" r=".5" fill="#94A3B8" opacity="0.25"/>
+<circle cx="305.08" cy="325.47" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="39.96" cy="193.97" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="228.89" cy="306.64" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="724.1" cy="157.05" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="865.05" cy="67.36" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="374.64" cy="284.81" r=".5" fill="#94A3B8" opacity="0.22"/>
+<circle cx="774.65" cy="360.94" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="771.11" cy="301.17" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="281.58" cy="228.81" r=".5" fill="#94A3B8" opacity="0.17"/>
+<circle cx="409.24" cy="343.38" r=".5" fill="#94A3B8" opacity="0.19"/>
+<circle cx="742.93" cy="248.83" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="662.28" cy="297.13" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="554.39" cy="166.56" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="245" cy="380.81" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="75.52" cy="193.64" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="795.62" cy="171.4" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="906.18" cy="57.32" r=".5" fill="#94A3B8" opacity="0.25"/>
+<circle cx="974.58" cy="230.6" r=".5" fill="#94A3B8" opacity="0.11"/>
+<circle cx="301.83" cy="273.57" r=".5" fill="#94A3B8" opacity="0.21"/>
+<circle cx="434.49" cy="134.46" r=".5" fill="#94A3B8" opacity="0.17"/>
+<circle cx="355.85" cy="344.35" r=".5" fill="#94A3B8" opacity="0.24"/>
+<circle cx="606.31" cy="199.02" r=".5" fill="#94A3B8" opacity="0.27"/>
+<circle cx="43.97" cy="375.61" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="398.57" cy="344.59" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="1009.72" cy="311.71" r=".5" fill="#94A3B8" opacity="0.25"/>
+<circle cx="230.51" cy="381.2" r=".5" fill="#94A3B8" opacity="0.23"/>
+<circle cx="787.99" cy="37.18" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="438.13" cy="145.79" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="1085.15" cy="131.39" r=".5" fill="#94A3B8" opacity="0.15"/>
+<circle cx="774.38" cy="97.75" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="203.45" cy="89.58" r=".5" fill="#94A3B8" opacity="0.20"/>
+<circle cx="390.1" cy="125.83" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="1098.04" cy="377.19" r=".5" fill="#94A3B8" opacity="0.19"/>
+<circle cx="1027.41" cy="312.83" r=".5" fill="#94A3B8" opacity="0.18"/>
+<circle cx="1035.64" cy="71.94" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="166.74" cy="157.51" r=".5" fill="#94A3B8" opacity="0.25"/>
+<circle cx="341.25" cy="174.53" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="1167.44" cy="48.75" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="1118.53" cy="204.55" r=".5" fill="#94A3B8" opacity="0.14"/>
+<circle cx="83.55" cy="33.81" r=".5" fill="#94A3B8" opacity="0.09"/>
+<circle cx="605.81" cy="260.42" r=".5" fill="#94A3B8" opacity="0.29"/>
+<circle cx="623.85" cy="237.59" r=".5" fill="#94A3B8" opacity="0.28"/>
+<circle cx="475.4" cy="323.1" r=".5" fill="#94A3B8" opacity="0.12"/>
+<circle cx="497.88" cy="43.78" r=".5" fill="#94A3B8" opacity="0.16"/>
+<circle cx="43.01" cy="261.41" r=".5" fill="#94A3B8" opacity="0.11"/>
+<polyline points="713.75,237.78 736.09,273.47 738.02,313.33 749.12,234.46 757.78,274.81" fill="none" stroke="#F59E0B" stroke-opacity=".38" stroke-width=".9" stroke-dasharray="202.93" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="202.93;202.93;0" keyTimes="0;0.302;1" dur="1.72s" fill="freeze"/></polyline>
+<polyline points="751.24,306.69 768.45,101" fill="none" stroke="#F59E0B" stroke-opacity=".38" stroke-width=".9" stroke-dasharray="206.41" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="206.41;206.41;0" keyTimes="0;0.348;1" dur="1.84s" fill="freeze"/></polyline>
+<polyline points="939.79,271.35 944.02,315.45 1000.51,96.55 998.44,146.51 1015.69,164.34" fill="none" stroke="#F59E0B" stroke-opacity=".38" stroke-width=".9" stroke-dasharray="345.18" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="345.18;345.18;0" keyTimes="0;0.388;1" dur="1.96s" fill="freeze"/></polyline>
+<polyline points="1078.91,146.58 1088.08,166.39 1079.09,249 1103.36,101.85 1105.62,141.78" fill="none" stroke="#F59E0B" stroke-opacity=".38" stroke-width=".9" stroke-dasharray="294.07" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="294.07;294.07;0" keyTimes="0;0.423;1" dur="2.08s" fill="freeze"/></polyline>
+<polyline points="1120.67,209 1120.81,235.66 1118.6,265.21 1145.88,144.11 1150.73,236.29" fill="none" stroke="#F59E0B" stroke-opacity=".38" stroke-width=".9" stroke-dasharray="272.75" stroke-dashoffset="0"><animate attributeName="stroke-dashoffset" values="272.75;272.75;0" keyTimes="0;0.455;1" dur="2.2s" fill="freeze"/></polyline>
+<circle cx="73.46" cy="106.44" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-07: 0 contributions</title></circle>
+<circle cx="77.04" cy="132.88" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-08: 0 contributions</title></circle>
+<circle cx="71.62" cy="175.99" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-09: 0 contributions</title></circle>
+<circle cx="74.87" cy="207.45" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-10: 0 contributions</title></circle>
+<circle cx="74.68" cy="246.88" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-11: 0 contributions</title></circle>
+<circle cx="72.75" cy="279.54" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-12: 0 contributions</title></circle>
+<circle cx="70.59" cy="310.72" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-13: 0 contributions</title></circle>
+<circle cx="96.79" cy="109.19" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-14: 0 contributions</title></circle>
+<circle cx="99.24" cy="146.58" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-15: 0 contributions</title></circle>
+<circle cx="92.41" cy="174.44" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-16: 0 contributions</title></circle>
+<circle cx="90.06" cy="209.07" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-17: 0 contributions</title></circle>
+<circle cx="95.38" cy="234.81" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-18: 0 contributions</title></circle>
+<circle cx="92.6" cy="277.99" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-19: 0 contributions</title></circle>
+<circle cx="89.73" cy="302.81" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-20: 0 contributions</title></circle>
+<circle cx="110.33" cy="107.92" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-21: 0 contributions</title></circle>
+<circle cx="109.58" cy="145.73" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-22: 0 contributions</title></circle>
+<circle cx="116.21" cy="173.8" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-23: 0 contributions</title></circle>
+<circle cx="118.14" cy="206.81" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-24: 0 contributions</title></circle>
+<circle cx="110.33" cy="235.73" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-25: 0 contributions</title></circle>
+<circle cx="112.82" cy="273.96" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-26: 0 contributions</title></circle>
+<circle cx="113.15" cy="309.59" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-27: 0 contributions</title></circle>
+<circle cx="131.64" cy="102.06" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-28: 0 contributions</title></circle>
+<circle cx="141.75" cy="146.51" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-29: 0 contributions</title></circle>
+<circle cx="140.76" cy="178.39" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-30: 0 contributions</title></circle>
+<circle cx="139.21" cy="208.29" r="1.05" fill="#475569" opacity="0.6"><title>2025-12-31: 0 contributions</title></circle>
+<circle cx="137.24" cy="246.18" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-01: 0 contributions</title></circle>
+<circle cx="136.72" cy="280.25" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-02: 0 contributions</title></circle>
+<circle cx="137.09" cy="313.33" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-03: 0 contributions</title></circle>
+<circle cx="161.22" cy="100.15" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-04: 0 contributions</title></circle>
+<circle cx="159.25" cy="146.44" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-05: 0 contributions</title></circle>
+<circle cx="156" cy="167.09" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-06: 0 contributions</title></circle>
+<circle cx="155.2" cy="214.79" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-07: 0 contributions</title></circle>
+<circle cx="152.61" cy="239.12" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-08: 0 contributions</title></circle>
+<circle cx="160.28" cy="270.72" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-09: 0 contributions</title></circle>
+<circle cx="160.38" cy="311.64" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-10: 0 contributions</title></circle>
+<circle cx="178.81" cy="100.72" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-11: 0 contributions</title></circle>
+<circle cx="181.26" cy="131.89" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-12: 0 contributions</title></circle>
+<circle cx="176.18" cy="167.8" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-13: 0 contributions</title></circle>
+<circle cx="173.02" cy="206.88" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-14: 0 contributions</title></circle>
+<circle cx="180.18" cy="235.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-15: 0 contributions</title></circle>
+<circle cx="175.05" cy="271.07" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-16: 0 contributions</title></circle>
+<circle cx="177.54" cy="314.04" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-17: 0 contributions</title></circle>
+<circle cx="202.89" cy="105.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-18: 0 contributions</title></circle>
+<circle cx="201.91" cy="136.06" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-19: 0 contributions</title></circle>
+<circle cx="195.32" cy="175.42" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-20: 0 contributions</title></circle>
+<circle cx="200.78" cy="211.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-21: 0 contributions</title></circle>
+<circle cx="193.15" cy="244.98" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-22: 0 contributions</title></circle>
+<circle cx="200.12" cy="275.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-23: 0 contributions</title></circle>
+<circle cx="200.96" cy="304.65" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-24: 0 contributions</title></circle>
+<circle cx="218.6" cy="107.99" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-25: 0 contributions</title></circle>
+<circle cx="222.51" cy="137.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-26: 0 contributions</title></circle>
+<circle cx="222.04" cy="180.65" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-27: 0 contributions</title></circle>
+<circle cx="213.8" cy="209.56" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-28: 0 contributions</title></circle>
+<circle cx="218.6" cy="242.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-29: 0 contributions</title></circle>
+<circle cx="220.11" cy="275.52" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-30: 0 contributions</title></circle>
+<circle cx="216.81" cy="314.46" r="1.05" fill="#475569" opacity="0.6"><title>2026-01-31: 0 contributions</title></circle>
+<circle cx="244.52" cy="111.66" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-01: 0 contributions</title></circle>
+<circle cx="244.47" cy="132.18" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-02: 0 contributions</title></circle>
+<circle cx="244.8" cy="180.08" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-03: 0 contributions</title></circle>
+<circle cx="234.59" cy="212.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-04: 0 contributions</title></circle>
+<circle cx="238.26" cy="231.35" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-05: 0 contributions</title></circle>
+<circle cx="233.74" cy="268.18" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-06: 0 contributions</title></circle>
+<circle cx="241.04" cy="311.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-07: 0 contributions</title></circle>
+<circle cx="254.48" cy="106.44" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-08: 0 contributions</title></circle>
+<circle cx="257.35" cy="129.14" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-09: 0 contributions</title></circle>
+<circle cx="256.65" cy="178.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-10: 0 contributions</title></circle>
+<circle cx="255.52" cy="207.87" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-11: 0 contributions</title></circle>
+<circle cx="263.28" cy="235.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-12: 0 contributions</title></circle>
+<circle cx="261.54" cy="278.91" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-13: 0 contributions</title></circle>
+<circle cx="260.51" cy="304.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-14: 0 contributions</title></circle>
+<circle cx="274.99" cy="107.42" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-15: 0 contributions</title></circle>
+<circle cx="275.79" cy="133.16" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-16: 0 contributions</title></circle>
+<circle cx="285.76" cy="168.36" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-17: 0 contributions</title></circle>
+<circle cx="277.06" cy="211.96" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-18: 0 contributions</title></circle>
+<circle cx="277.72" cy="234.46" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-19: 0 contributions</title></circle>
+<circle cx="275.84" cy="273.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-20: 0 contributions</title></circle>
+<circle cx="284.68" cy="302.74" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-21: 0 contributions</title></circle>
+<circle cx="295.78" cy="105.45" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-22: 0 contributions</title></circle>
+<circle cx="295.54" cy="144.46" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-23: 0 contributions</title></circle>
+<circle cx="305.56" cy="167.8" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-24: 0 contributions</title></circle>
+<circle cx="295.31" cy="205.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-25: 0 contributions</title></circle>
+<circle cx="299.49" cy="231.07" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-26: 0 contributions</title></circle>
+<circle cx="296.67" cy="272.98" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-27: 0 contributions</title></circle>
+<circle cx="305.38" cy="299.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-02-28: 0 contributions</title></circle>
+<circle cx="319.53" cy="99.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-01: 0 contributions</title></circle>
+<circle cx="323.91" cy="138.6" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-02: 0 contributions</title></circle>
+<circle cx="319.01" cy="163.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-03: 0 contributions</title></circle>
+<circle cx="321.74" cy="202.65" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-04: 0 contributions</title></circle>
+<circle cx="319.01" cy="239.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-05: 0 contributions</title></circle>
+<circle cx="318.12" cy="279.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-06: 0 contributions</title></circle>
+<circle cx="325.93" cy="312.55" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-07: 0 contributions</title></circle>
+<circle cx="343.61" cy="101" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-08: 0 contributions</title></circle>
+<circle cx="342.44" cy="137.54" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-09: 0 contributions</title></circle>
+<circle cx="347.42" cy="177.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-10: 0 contributions</title></circle>
+<circle cx="336.36" cy="207.24" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-11: 0 contributions</title></circle>
+<circle cx="343.52" cy="237.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-12: 0 contributions</title></circle>
+<circle cx="340.84" cy="271.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-13: 0 contributions</title></circle>
+<circle cx="341.78" cy="299.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-14: 0 contributions</title></circle>
+<circle cx="366.56" cy="95.49" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-15: 0 contributions</title></circle>
+<circle cx="357.06" cy="138.25" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-16: 0 contributions</title></circle>
+<circle cx="360.54" cy="163.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-17: 0 contributions</title></circle>
+<circle cx="367.55" cy="202.65" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-18: 0 contributions</title></circle>
+<circle cx="362.05" cy="232.41" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-19: 0 contributions</title></circle>
+<circle cx="367.55" cy="273.68" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-20: 0 contributions</title></circle>
+<circle cx="362.47" cy="308.67" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-21: 0 contributions</title></circle>
+<circle cx="378.6" cy="103.89" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-22: 0 contributions</title></circle>
+<circle cx="385.85" cy="130.76" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-23: 0 contributions</title></circle>
+<circle cx="379.78" cy="181" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-24: 0 contributions</title></circle>
+<circle cx="378.36" cy="202.86" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-25: 0 contributions</title></circle>
+<circle cx="383.02" cy="244.34" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-26: 0 contributions</title></circle>
+<circle cx="380.39" cy="265.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-27: 0 contributions</title></circle>
+<circle cx="380.58" cy="314.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-28: 0 contributions</title></circle>
+<circle cx="407.58" cy="105.02" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-29: 0 contributions</title></circle>
+<circle cx="399.06" cy="141" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-30: 0 contributions</title></circle>
+<circle cx="399.67" cy="165.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-03-31: 0 contributions</title></circle>
+<circle cx="397.6" cy="210.62" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-01: 0 contributions</title></circle>
+<circle cx="405.41" cy="235.24" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-02: 0 contributions</title></circle>
+<circle cx="397.6" cy="269.38" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-03: 0 contributions</title></circle>
+<circle cx="401.79" cy="309.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-04: 0 contributions</title></circle>
+<circle cx="421.07" cy="95.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-05: 0 contributions</title></circle>
+<circle cx="422.53" cy="147" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-06: 0 contributions</title></circle>
+<circle cx="427.19" cy="169.28" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-07: 0 contributions</title></circle>
+<circle cx="422.81" cy="211.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-08: 0 contributions</title></circle>
+<circle cx="430.11" cy="233.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-09: 0 contributions</title></circle>
+<circle cx="429.78" cy="274.95" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-10: 0 contributions</title></circle>
+<circle cx="429.73" cy="313.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-11: 0 contributions</title></circle>
+<circle cx="445.62" cy="95.49" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-12: 0 contributions</title></circle>
+<circle cx="447.41" cy="135.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-13: 0 contributions</title></circle>
+<circle cx="448.45" cy="176.48" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-14: 0 contributions</title></circle>
+<circle cx="442.89" cy="213.87" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-15: 0 contributions</title></circle>
+<circle cx="444.16" cy="233.75" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-16: 0 contributions</title></circle>
+<circle cx="439.04" cy="281.59" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-17: 0 contributions</title></circle>
+<circle cx="446.28" cy="303.38" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-18: 0 contributions</title></circle>
+<circle cx="462.46" cy="104.11" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-19: 0 contributions</title></circle>
+<circle cx="461.24" cy="137.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-20: 0 contributions</title></circle>
+<circle cx="465.94" cy="163.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-21: 0 contributions</title></circle>
+<circle cx="467.68" cy="210.48" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-22: 0 contributions</title></circle>
+<circle cx="465.71" cy="237.49" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-23: 0 contributions</title></circle>
+<circle cx="459.96" cy="276.65" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-24: 0 contributions</title></circle>
+<circle cx="463.02" cy="311" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-25: 0 contributions</title></circle>
+<circle cx="489.22" cy="103.61" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-26: 0 contributions</title></circle>
+<circle cx="486.64" cy="130.98" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-27: 0 contributions</title></circle>
+<circle cx="481.27" cy="164.62" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-28: 0 contributions</title></circle>
+<circle cx="488.38" cy="212.74" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-29: 0 contributions</title></circle>
+<circle cx="483.62" cy="243.64" r="1.05" fill="#475569" opacity="0.6"><title>2026-04-30: 0 contributions</title></circle>
+<circle cx="482.78" cy="265.42" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-01: 0 contributions</title></circle>
+<circle cx="486.78" cy="300.48" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-02: 0 contributions</title></circle>
+<circle cx="504.27" cy="95.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-03: 0 contributions</title></circle>
+<circle cx="510.34" cy="139.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-04: 0 contributions</title></circle>
+<circle cx="505.49" cy="180.29" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-05: 0 contributions</title></circle>
+<circle cx="500.79" cy="197.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-06: 0 contributions</title></circle>
+<circle cx="512.22" cy="248.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-07: 0 contributions</title></circle>
+<circle cx="510.29" cy="270.72" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-08: 0 contributions</title></circle>
+<circle cx="511.8" cy="307.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-09: 0 contributions</title></circle>
+<circle cx="530.42" cy="106.29" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-10: 0 contributions</title></circle>
+<circle cx="525.39" cy="137.75" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-11: 0 contributions</title></circle>
+<circle cx="532.07" cy="168.36" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-12: 0 contributions</title></circle>
+<circle cx="524.16" cy="209.14" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-13: 0 contributions</title></circle>
+<circle cx="532.4" cy="231.64" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-14: 0 contributions</title></circle>
+<circle cx="529.67" cy="268.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-15: 0 contributions</title></circle>
+<circle cx="530.14" cy="313.61" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-16: 0 contributions</title></circle>
+<circle cx="548.81" cy="102.13" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-17: 0 contributions</title></circle>
+<circle cx="552.39" cy="146.51" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-18: 0 contributions</title></circle>
+<circle cx="547.16" cy="172.04" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-19: 0 contributions</title></circle>
+<circle cx="542.51" cy="211.96" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-20: 0 contributions</title></circle>
+<circle cx="542.84" cy="231.14" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-21: 0 contributions</title></circle>
+<circle cx="547.87" cy="267.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-22: 0 contributions</title></circle>
+<circle cx="548.48" cy="311.56" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-23: 0 contributions</title></circle>
+<circle cx="569.98" cy="95.92" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-24: 0 contributions</title></circle>
+<circle cx="573.84" cy="143.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-25: 0 contributions</title></circle>
+<circle cx="563.15" cy="168.86" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-26: 0 contributions</title></circle>
+<circle cx="574.26" cy="198.2" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-27: 0 contributions</title></circle>
+<circle cx="564.52" cy="235.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-28: 0 contributions</title></circle>
+<circle cx="569.98" cy="279.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-29: 0 contributions</title></circle>
+<circle cx="566.21" cy="309.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-30: 0 contributions</title></circle>
+<circle cx="584.46" cy="96.27" r="1.05" fill="#475569" opacity="0.6"><title>2026-05-31: 0 contributions</title></circle>
+<circle cx="588.22" cy="142.84" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-01: 0 contributions</title></circle>
+<circle cx="590.86" cy="164.27" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-02: 0 contributions</title></circle>
+<circle cx="589.07" cy="198.34" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-03: 0 contributions</title></circle>
+<circle cx="585.21" cy="239.54" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-04: 0 contributions</title></circle>
+<circle cx="586.86" cy="272.41" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-05: 0 contributions</title></circle>
+<circle cx="585.21" cy="299.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-06: 0 contributions</title></circle>
+<circle cx="614.94" cy="111.94" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-07: 0 contributions</title></circle>
+<circle cx="614.75" cy="145.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-08: 0 contributions</title></circle>
+<circle cx="610.09" cy="179.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-09: 0 contributions</title></circle>
+<circle cx="611.6" cy="204.27" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-10: 0 contributions</title></circle>
+<circle cx="613.11" cy="236.36" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-11: 0 contributions</title></circle>
+<circle cx="610.47" cy="273.68" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-12: 0 contributions</title></circle>
+<circle cx="611.65" cy="315.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-13: 0 contributions</title></circle>
+<circle cx="626.22" cy="104.11" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-14: 0 contributions</title></circle>
+<circle cx="628.34" cy="131.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-15: 0 contributions</title></circle>
+<circle cx="625.99" cy="170.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-16: 0 contributions</title></circle>
+<circle cx="636.2" cy="202.36" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-17: 0 contributions</title></circle>
+<circle cx="629.19" cy="245.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-18: 0 contributions</title></circle>
+<circle cx="631.73" cy="275.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-19: 0 contributions</title></circle>
+<circle cx="628.67" cy="309.16" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-20: 0 contributions</title></circle>
+<circle cx="656.05" cy="97.54" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-21: 0 contributions</title></circle>
+<circle cx="649.08" cy="137.33" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-22: 0 contributions</title></circle>
+<circle cx="652.89" cy="175.07" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-23: 0 contributions</title></circle>
+<circle cx="646.21" cy="199.12" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-24: 0 contributions</title></circle>
+<circle cx="653.69" cy="247.16" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-06-25: 1 contribution</title></circle>
+<circle cx="651.62" cy="271.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-26: 0 contributions</title></circle>
+<circle cx="653.36" cy="302.46" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-27: 0 contributions</title></circle>
+<circle cx="675.89" cy="110.18" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-28: 0 contributions</title></circle>
+<circle cx="670.58" cy="145.09" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-29: 0 contributions</title></circle>
+<circle cx="676.98" cy="178.11" r="1.05" fill="#475569" opacity="0.6"><title>2026-06-30: 0 contributions</title></circle>
+<circle cx="675.24" cy="213.8" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-01: 0 contributions</title></circle>
+<circle cx="670.67" cy="237.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-02: 0 contributions</title></circle>
+<circle cx="667.14" cy="269.24" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-03: 0 contributions</title></circle>
+<circle cx="674.48" cy="316.29" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-04: 0 contributions</title></circle>
+<circle cx="692.16" cy="95.07" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-05: 0 contributions</title></circle>
+<circle cx="687.27" cy="144.81" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-06: 0 contributions</title></circle>
+<circle cx="688.68" cy="169.14" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-07: 0 contributions</title></circle>
+<circle cx="686.99" cy="205.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-08: 0 contributions</title></circle>
+<circle cx="691.98" cy="233.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-09: 0 contributions</title></circle>
+<circle cx="690.47" cy="265.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-10: 0 contributions</title></circle>
+<circle cx="694.38" cy="309.52" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-11: 0 contributions</title></circle>
+<circle cx="717" cy="104.04" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-12: 0 contributions</title></circle>
+<circle cx="716.95" cy="141.56" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-13: 0 contributions</title></circle>
+<circle cx="707.49" cy="168.58" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-14: 0 contributions</title></circle>
+<circle cx="710.22" cy="202.22" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-15: 0 contributions</title></circle>
+<circle cx="713.75" cy="237.78" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-07-16: 1 contribution</title><animate attributeName="opacity" values="0.85;0.2975;0.85" dur="6.25s" begin="4.65s" repeatCount="indefinite"/></circle>
+<circle cx="710.41" cy="266.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-17: 0 contributions</title></circle>
+<circle cx="714.18" cy="314.53" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-18: 0 contributions</title></circle>
+<circle cx="732.28" cy="107.49" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-19: 0 contributions</title></circle>
+<circle cx="727.2" cy="142.2" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-20: 0 contributions</title></circle>
+<circle cx="735.44" cy="176.06" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-21: 0 contributions</title></circle>
+<circle cx="733.55" cy="200.6" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-22: 0 contributions</title></circle>
+<circle cx="733.79" cy="245.33" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-07-23: 1 contribution</title><animate attributeName="opacity" values="0.85;0.2975;0.85" dur="6.34s" begin="0.04s" repeatCount="indefinite"/></circle>
+<circle cx="736.09" cy="273.47" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-07-24: 3 contributions</title></circle>
+<circle cx="738.02" cy="313.33" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-07-25: 6 contributions</title><animate attributeName="opacity" values="0.95;0.33249999999999996;0.95" dur="6.55s" begin="3.92s" repeatCount="indefinite"/></circle>
+<circle cx="757.21" cy="102.2" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-26: 0 contributions</title></circle>
+<circle cx="757.26" cy="130.98" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-27: 0 contributions</title></circle>
+<circle cx="751.42" cy="174.22" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-28: 0 contributions</title></circle>
+<circle cx="751.94" cy="204.62" r="1.05" fill="#475569" opacity="0.6"><title>2026-07-29: 0 contributions</title></circle>
+<g filter="url(#glow)"><title>2026-07-30: 12 contributions</title><path d="M740.12 234.46H758.12M749.12 225.46V243.46" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.38s" begin="1.31s" repeatCount="indefinite"/></path><circle cx="749.12" cy="234.46" r="3.0" fill="#FBBF24"/></g>
+<circle cx="757.78" cy="274.81" r="3.0" fill="#FBBF24" opacity="1.0"><title>2026-07-31: 7 contributions</title><animate attributeName="opacity" values="1.0;0.35;1.0" dur="4.43s" begin="3.95s" repeatCount="indefinite"/></circle>
+<circle cx="751.24" cy="306.69" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-08-01: 1 contribution</title></circle>
+<circle cx="768.45" cy="101" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-08-02: 6 contributions</title></circle>
+<circle cx="768.92" cy="139.87" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-03: 0 contributions</title></circle>
+<circle cx="772.02" cy="172.46" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-04: 0 contributions</title></circle>
+<circle cx="772.02" cy="198.62" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-05: 0 contributions</title></circle>
+<circle cx="775.41" cy="236.44" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-06: 0 contributions</title></circle>
+<circle cx="772.02" cy="266.13" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-07: 0 contributions</title></circle>
+<circle cx="775.04" cy="313.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-08: 0 contributions</title></circle>
+<circle cx="797.99" cy="105.94" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-09: 0 contributions</title></circle>
+<circle cx="791.73" cy="135.99" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-10: 0 contributions</title></circle>
+<circle cx="800.39" cy="169.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-11: 0 contributions</title></circle>
+<circle cx="791.02" cy="209.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-12: 0 contributions</title></circle>
+<circle cx="789.47" cy="246.04" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-13: 0 contributions</title></circle>
+<circle cx="798.18" cy="277.56" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-14: 0 contributions</title></circle>
+<circle cx="793.56" cy="308.32" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-15: 0 contributions</title></circle>
+<circle cx="814.21" cy="104.25" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-16: 0 contributions</title></circle>
+<circle cx="817.18" cy="135.21" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-17: 0 contributions</title></circle>
+<circle cx="816.71" cy="172.04" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-18: 0 contributions</title></circle>
+<circle cx="813.65" cy="202.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-19: 0 contributions</title></circle>
+<circle cx="815.01" cy="236.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-20: 0 contributions</title></circle>
+<circle cx="812.14" cy="280.53" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-21: 0 contributions</title></circle>
+<circle cx="816.66" cy="305" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-22: 0 contributions</title></circle>
+<circle cx="837.31" cy="107.28" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-23: 0 contributions</title></circle>
+<circle cx="834.39" cy="137.68" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-24: 0 contributions</title></circle>
+<circle cx="836.27" cy="167.24" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-25: 0 contributions</title></circle>
+<circle cx="838.15" cy="211.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-26: 0 contributions</title></circle>
+<circle cx="838.34" cy="233.54" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-27: 0 contributions</title></circle>
+<circle cx="834.06" cy="274.88" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-28: 0 contributions</title></circle>
+<circle cx="834.86" cy="308.32" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-29: 0 contributions</title></circle>
+<circle cx="853.76" cy="109.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-30: 0 contributions</title></circle>
+<circle cx="851.27" cy="145.73" r="1.05" fill="#475569" opacity="0.6"><title>2026-08-31: 0 contributions</title></circle>
+<circle cx="858.28" cy="173.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-01: 0 contributions</title></circle>
+<circle cx="858.71" cy="212.81" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-02: 0 contributions</title></circle>
+<circle cx="857.91" cy="238.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-03: 0 contributions</title></circle>
+<circle cx="854.14" cy="277.21" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-04: 0 contributions</title></circle>
+<circle cx="856.87" cy="312.34" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-05: 0 contributions</title></circle>
+<circle cx="877.94" cy="106.44" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-06: 0 contributions</title></circle>
+<circle cx="871.82" cy="132.25" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-07: 0 contributions</title></circle>
+<circle cx="875.4" cy="166.53" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-08: 0 contributions</title></circle>
+<circle cx="882.36" cy="202.93" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-09: 0 contributions</title></circle>
+<circle cx="878.74" cy="242.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-10: 0 contributions</title></circle>
+<circle cx="874.88" cy="282.51" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-11: 0 contributions</title></circle>
+<circle cx="878.88" cy="315.31" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-12: 0 contributions</title></circle>
+<circle cx="898.45" cy="111.02" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-13: 0 contributions</title></circle>
+<circle cx="892.42" cy="134.44" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-14: 0 contributions</title></circle>
+<circle cx="896.47" cy="176.76" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-15: 0 contributions</title></circle>
+<circle cx="893.32" cy="199.33" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-16: 0 contributions</title></circle>
+<circle cx="903.11" cy="238.55" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-17: 0 contributions</title></circle>
+<circle cx="894.54" cy="270.79" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-18: 0 contributions</title></circle>
+<circle cx="903.53" cy="306.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-19: 0 contributions</title></circle>
+<circle cx="919.28" cy="111.16" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-20: 0 contributions</title></circle>
+<circle cx="922.53" cy="129.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-21: 0 contributions</title></circle>
+<circle cx="922.34" cy="176.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-22: 0 contributions</title></circle>
+<circle cx="915.85" cy="205.96" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-23: 0 contributions</title></circle>
+<circle cx="914.95" cy="241.59" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-24: 0 contributions</title></circle>
+<circle cx="916.27" cy="265.07" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-25: 0 contributions</title></circle>
+<circle cx="923.56" cy="308.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-26: 0 contributions</title></circle>
+<circle cx="933.95" cy="108.69" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-27: 0 contributions</title></circle>
+<circle cx="933.72" cy="145.52" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-28: 0 contributions</title></circle>
+<circle cx="941.15" cy="164.06" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-29: 0 contributions</title></circle>
+<circle cx="937.81" cy="199.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-09-30: 0 contributions</title></circle>
+<circle cx="938.33" cy="237.78" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-01: 0 contributions</title></circle>
+<circle cx="939.79" cy="271.35" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-10-02: 5 contributions</title></circle>
+<circle cx="944.02" cy="315.45" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-10-03: 2 contributions</title></circle>
+<circle cx="959.87" cy="107.92" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-04: 0 contributions</title></circle>
+<circle cx="954.46" cy="136.48" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-05: 0 contributions</title></circle>
+<circle cx="963.07" cy="171.33" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-06: 0 contributions</title></circle>
+<circle cx="963.68" cy="211.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-07: 0 contributions</title></circle>
+<circle cx="960.53" cy="240.67" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-08: 0 contributions</title></circle>
+<circle cx="957.61" cy="282.22" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-09: 0 contributions</title></circle>
+<circle cx="953.94" cy="316.58" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-10: 0 contributions</title></circle>
+<circle cx="976.85" cy="112.15" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-10-11: 1 contribution</title></circle>
+<circle cx="984.99" cy="132.88" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-12: 0 contributions</title></circle>
+<circle cx="980.38" cy="173.66" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-10-13: 1 contribution</title></circle>
+<circle cx="981.41" cy="207.31" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-10-14: 2 contributions</title></circle>
+<circle cx="975.06" cy="245.47" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-15: 0 contributions</title></circle>
+<circle cx="976.61" cy="265.14" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-16: 0 contributions</title></circle>
+<circle cx="976.56" cy="301.89" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-17: 0 contributions</title></circle>
+<circle cx="1000.51" cy="96.55" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-10-18: 3 contributions</title></circle>
+<g filter="url(#glow)"><title>2026-10-19: 29 contributions</title><path d="M989.44 146.51H1007.44M998.44 137.51V155.51" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.43s" begin="0.11s" repeatCount="indefinite"/></path><circle cx="998.44" cy="146.51" r="3.8" fill="#FFFFFF"/></g>
+<circle cx="997.73" cy="179.87" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-20: 0 contributions</title></circle>
+<circle cx="1006.44" cy="214.01" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-21: 0 contributions</title></circle>
+<circle cx="997.78" cy="242.22" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-22: 0 contributions</title></circle>
+<circle cx="1003.38" cy="273.05" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-23: 0 contributions</title></circle>
+<circle cx="1003.24" cy="302.67" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-24: 0 contributions</title></circle>
+<circle cx="1020.54" cy="97.19" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-25: 0 contributions</title></circle>
+<circle cx="1018.19" cy="133.38" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-26: 0 contributions</title></circle>
+<circle cx="1015.69" cy="164.34" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-10-27: 5 contributions</title></circle>
+<circle cx="1017.25" cy="202.08" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-28: 0 contributions</title></circle>
+<circle cx="1023.88" cy="248.93" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-29: 0 contributions</title></circle>
+<circle cx="1020.87" cy="271.71" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-30: 0 contributions</title></circle>
+<circle cx="1021.34" cy="302.88" r="1.05" fill="#475569" opacity="0.6"><title>2026-10-31: 0 contributions</title></circle>
+<circle cx="1042.98" cy="107.28" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-01: 0 contributions</title></circle>
+<circle cx="1047.16" cy="129.21" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-11-02: 4 contributions</title></circle>
+<circle cx="1041.66" cy="165.33" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-03: 0 contributions</title></circle>
+<circle cx="1045.99" cy="203.85" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-04: 0 contributions</title></circle>
+<circle cx="1043.92" cy="241.16" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-05: 0 contributions</title></circle>
+<circle cx="1041.33" cy="272.48" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-11-06: 1 contribution</title></circle>
+<circle cx="1048.11" cy="304.51" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-07: 0 contributions</title></circle>
+<circle cx="1063.62" cy="103.96" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-08: 0 contributions</title></circle>
+<circle cx="1067.86" cy="134.44" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-11-09: 4 contributions</title></circle>
+<circle cx="1062.21" cy="180.08" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-11-10: 4 contributions</title></circle>
+<circle cx="1062.64" cy="214.93" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-11: 0 contributions</title></circle>
+<circle cx="1068.66" cy="243.49" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-11-12: 1 contribution</title><animate attributeName="opacity" values="0.85;0.2975;0.85" dur="4.42s" begin="3.76s" repeatCount="indefinite"/></circle>
+<circle cx="1060.56" cy="279.82" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-13: 0 contributions</title></circle>
+<circle cx="1067.81" cy="310.22" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-14: 0 contributions</title></circle>
+<circle cx="1081.68" cy="102.06" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-15: 0 contributions</title></circle>
+<g filter="url(#glow)"><title>2026-11-16: 17 contributions</title><path d="M1069.91 146.58H1087.91M1078.91 137.58V155.58" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.47s" begin="1.64s" repeatCount="indefinite"/></path><circle cx="1078.91" cy="146.58" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-11-17: 50 contributions</title><path d="M1079.08 166.39H1097.08M1088.08 157.39V175.39" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.76s" begin="2.77s" repeatCount="indefinite"/></path><circle cx="1088.08" cy="166.39" r="3.8" fill="#FFFFFF"/></g>
+<circle cx="1080.04" cy="203.14" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-11-18: 5 contributions</title></circle>
+<g filter="url(#glow)"><title>2026-11-19: 22 contributions</title><path d="M1070.09 249H1088.09M1079.09 240V258" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.12s" begin="0.94s" repeatCount="indefinite"/></path><circle cx="1079.09" cy="249" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-11-20: 16 contributions</title><path d="M1070.99 276.93H1088.99M1079.99 267.93V285.93" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.62s" begin="1.76s" repeatCount="indefinite"/></path><circle cx="1079.99" cy="276.93" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-11-21: 9 contributions</title><path d="M1077.53 305.21H1095.53M1086.53 296.21V314.21" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.23s" begin="0.05s" repeatCount="indefinite"/></path><circle cx="1086.53" cy="305.21" r="3.0" fill="#FBBF24"/></g>
+<g filter="url(#glow)"><title>2026-11-22: 54 contributions</title><path d="M1094.36 101.85H1112.36M1103.36 92.85V110.85" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.63s" begin="0.77s" repeatCount="indefinite"/></path><circle cx="1103.36" cy="101.85" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-11-23: 21 contributions</title><path d="M1096.62 141.78H1114.62M1105.62 132.78V150.78" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.89s" begin="2.95s" repeatCount="indefinite"/></path><circle cx="1105.62" cy="141.78" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-11-24: 12 contributions</title><path d="M1089.99 180.93H1107.99M1098.99 171.93V189.93" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.33s" begin="0.64s" repeatCount="indefinite"/></path><circle cx="1098.99" cy="180.93" r="3.0" fill="#FBBF24"/></g>
+<g filter="url(#glow)"><title>2026-11-25: 10 contributions</title><path d="M1095.59 203.92H1113.59M1104.59 194.92V212.92" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.86s" begin="2.9s" repeatCount="indefinite"/></path><circle cx="1104.59" cy="203.92" r="3.0" fill="#FBBF24"/></g>
+<circle cx="1109.01" cy="239.05" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-26: 0 contributions</title></circle>
+<circle cx="1107.74" cy="275.87" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-27: 0 contributions</title></circle>
+<circle cx="1107.36" cy="302.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-28: 0 contributions</title></circle>
+<circle cx="1120.72" cy="103.26" r="1.05" fill="#475569" opacity="0.6"><title>2026-11-29: 0 contributions</title></circle>
+<circle cx="1123.68" cy="135.14" r="3.0" fill="#FBBF24" opacity="1.0"><title>2026-11-30: 9 contributions</title></circle>
+<circle cx="1129.89" cy="176.55" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-12-01: 6 contributions</title><animate attributeName="opacity" values="0.95;0.33249999999999996;0.95" dur="3s" begin="3.49s" repeatCount="indefinite"/></circle>
+<g filter="url(#glow)"><title>2026-12-02: 26 contributions</title><path d="M1111.67 209H1129.67M1120.67 200V218" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.35s" begin="1.13s" repeatCount="indefinite"/></path><circle cx="1120.67" cy="209" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-12-03: 49 contributions</title><path d="M1111.81 235.66H1129.81M1120.81 226.66V244.66" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="4.12s" begin="2.27s" repeatCount="indefinite"/></path><circle cx="1120.81" cy="235.66" r="3.8" fill="#FFFFFF"/></g>
+<g filter="url(#glow)"><title>2026-12-04: 23 contributions</title><path d="M1109.6 265.21H1127.6M1118.6 256.21V274.21" stroke="#FDE68A" stroke-width=".8" opacity=".7"><animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.36s" begin="2.88s" repeatCount="indefinite"/></path><circle cx="1118.6" cy="265.21" r="3.8" fill="#FFFFFF"/></g>
+<circle cx="1130.32" cy="313.05" r="1.05" fill="#475569" opacity="0.6"><title>2026-12-05: 0 contributions</title></circle>
+<circle cx="1147.11" cy="105.52" r="1.7" fill="#38BDF8" opacity="0.85"><title>2026-12-06: 3 contributions</title></circle>
+<circle cx="1145.88" cy="144.11" r="3.0" fill="#FBBF24" opacity="1.0"><title>2026-12-07: 9 contributions</title></circle>
+<circle cx="1149.93" cy="178.81" r="1.05" fill="#475569" opacity="0.6"><title>2026-12-08: 0 contributions</title></circle>
+<circle cx="1148.19" cy="210.2" r="1.05" fill="#475569" opacity="0.6"><title>2026-12-09: 0 contributions</title></circle>
+<circle cx="1150.73" cy="236.29" r="3.0" fill="#FBBF24" opacity="1.0"><title>2026-12-10: 9 contributions</title><animate attributeName="opacity" values="1.0;0.35;1.0" dur="5.45s" begin="4.67s" repeatCount="indefinite"/></circle>
+<circle cx="1144.99" cy="268.39" r="2.3" fill="#7DD3FC" opacity="0.95"><title>2026-12-11: 4 contributions</title><animate attributeName="opacity" values="0.95;0.33249999999999996;0.95" dur="4.5s" begin="3.11s" repeatCount="indefinite"/></circle>
+<circle cx="1145.46" cy="314.39" r="1.05" fill="#475569" opacity="0.6"><title>2026-12-12: 0 contributions</title></circle>
+<text x="74" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">DEC</text>
+<text x="156.4" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">JAN</text>
+<text x="238.8" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">FEB</text>
+<text x="321.2" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">MAR</text>
+<text x="424.2" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">APR</text>
+<text x="506.6" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">MAY</text>
+<text x="609.6" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">JUN</text>
+<text x="692" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">JUL</text>
+<text x="774.4" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">AUG</text>
+<text x="877.4" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">SEP</text>
+<text x="959.8" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">OCT</text>
+<text x="1042.2" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">NOV</text>
+<text x="1145.2" y="342" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">DEC</text>
+<text x="30" y="141" class="mono" font-size="8.5" letter-spacing="1" fill="#64748B">MON</text>
+<text x="30" y="209" class="mono" font-size="8.5" letter-spacing="1" fill="#64748B">WED</text>
+<text x="30" y="277" class="mono" font-size="8.5" letter-spacing="1" fill="#64748B">FRI</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0.0000;0.6000;0.6300;0.7000;1.0000" dur="11s" repeatCount="indefinite"/><line x1="0" y1="0" x2="-80" y2="-26" stroke="#FDE68A" stroke-width="1.4" stroke-linecap="round"/><animateTransform attributeName="transform" type="translate" values="300 40;300 40;760 190;760 190" keyTimes="0;.6;.7;1" dur="11s" repeatCount="indefinite"/></g>
+<text x="40" y="46" class="mono" font-size="10" letter-spacing="1.5" fill="#64748B">TOTAL</text><text x="40" y="68" class="sans" font-size="18" font-weight="800" fill="#F8FAFC">454</text>
+<text x="230" y="46" class="mono" font-size="10" letter-spacing="1.5" fill="#64748B">ACTIVE DAYS</text><text x="230" y="68" class="sans" font-size="18" font-weight="800" fill="#F8FAFC">41</text>
+<text x="420" y="46" class="mono" font-size="10" letter-spacing="1.5" fill="#64748B">LONGEST STREAK</text><text x="420" y="68" class="sans" font-size="18" font-weight="800" fill="#F8FAFC">10d</text>
+<text x="630" y="46" class="mono" font-size="10" letter-spacing="1.5" fill="#64748B">PEAK</text><text x="630" y="68" class="sans" font-size="18" font-weight="800" fill="#F8FAFC">54 · 22 NOV 2026</text>
+<text x="1160" y="46" text-anchor="end" class="mono" font-size="10" letter-spacing="1.5" fill="#F59E0B">SKY SURVEY // LAST 365 DAYS</text><text x="1160" y="66" text-anchor="end" class="mono" font-size="10" letter-spacing="1" fill="#64748B">1 star = 1 day · brightness = contributions</text>
+<text x="600.0" y="404" text-anchor="middle" class="mono" font-size="9.5" letter-spacing="1.5" fill="#64748B">RENDERED 2026-12-12 14:58 UTC FROM github.com/krishnasidhvi · REGENERATES DAILY</text>
+</svg>
